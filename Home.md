@@ -1,5 +1,8 @@
 For now, there are just a few notes and ideas.
 
+goals:
+get minimal diffs. get readable diffs. somewhat more readable raw representation.
+
 File suffix `.jupyter`?
 
 Very small and restricted subset of YAML.
@@ -33,5 +36,5 @@ YAML version 1.1 or 1.2? Ideally compatible with both.
 
 Should avoid all problems with YAML, see e.g. https://noyaml.com/
 
-Round trip YAML->JSON->YAML should be bit-exact.
+Round trip YAML->JSON->YAML should be bit-exact (that's the whole point about getting minimal diffs).
 Round trip JSON->YAML->JSON will not be exact.
