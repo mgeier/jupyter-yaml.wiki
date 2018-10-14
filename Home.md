@@ -15,6 +15,7 @@ The last `\n` is stripped, backslash-escaped things are replaced.
 Double quotes remain untouched.
 
 `x\"` cannot happen in literal YAML string, only `x"` or `x\\"`.
+Every backslash must escape something (or be escaped).
 
 Empty source line always contain leading spaces (to keep diffs minimal).
 
