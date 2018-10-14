@@ -1,6 +1,7 @@
 For now, there are just a few notes and ideas.
 
 Very small and restricted subset of YAML.
+Writing: extremely strict; reading: just normal YAML.
 
 No "list of lines", use literal strings.
 
