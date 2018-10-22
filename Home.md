@@ -19,6 +19,9 @@ Double quotes remain untouched.
 
 `x\"` cannot happen in literal YAML string, only `x"` or `x\\"`.
 Every backslash must escape something (or be escaped).
+Alternatively, there might be no escaping at all,
+characters are stored directly, even if they are non-printable.
+Questions: What happens with `\0`, what happens with `\r` and `\r\n` in outputs?
 
 Empty source line always contain leading spaces (to keep diffs minimal).
 
