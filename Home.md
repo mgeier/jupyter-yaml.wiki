@@ -14,7 +14,7 @@ Strings for Markdown, Code Input/Output etc. use "literal" mode with `|+2`.
 
 But ... there is additional processing.
 When going from YAML to Jupyter:
-The last `\n` is stripped, backslash-escaped things are replaced.
+The last `\n` is stripped, backslash-escaped things are replaced (or not?).
 Double quotes remain untouched.
 
 `x\"` cannot happen in literal YAML string, only `x"` or `x\\"`.
@@ -22,6 +22,8 @@ Every backslash must escape something (or be escaped).
 Alternatively, there might be no escaping at all,
 characters are stored directly, even if they are non-printable.
 Questions: What happens with `\0`, what happens with `\r` and `\r\n` in outputs?
+
+What happens with different line endings on Unix and Windows?
 
 Empty source line always contain leading spaces (to keep diffs minimal).
 
