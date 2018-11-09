@@ -29,11 +29,11 @@ code 22
         'text/x-haskell': 'main = putStrLn "Hello, world!"',
     }, raw=True)
   display_data
-   text/x-haskell
+  - text/x-haskell
     main = putStrLn "Hello, world!"
-   text/x-python
+  - text/x-python
     print("Hello, world!")
-   metadata
+  - metadata
     {
       "bla": 25
     }
@@ -48,11 +48,11 @@ code 23
 code 4
     1 / 0
   error
-   ename
+  - ename
     ZeroDivisionError
-   evalue
+  - evalue
     division by zero
-   traceback
+  - traceback
     [0;31m---------------------------------------------------------------------------[0m
    -
     [0;31mZeroDivisionError[0m                         Traceback (most recent call last)
@@ -65,9 +65,9 @@ code 4
 code 6
     JSON({'one': 1})
   execute_result
-   text/plain
+  - text/plain
     <IPython.core.display.JSON object>
-   application/json json
+  - application/json json
     {
      "one": 1
     }
@@ -75,7 +75,7 @@ code 9
     # Empty output!
     display({'text/plain': ''}, raw=True)
   display_data
-   text/plain
+  - text/plain
 metadata
   {
    "kernelspec": {
