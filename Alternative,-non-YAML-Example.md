@@ -29,11 +29,14 @@ code 22
         'text/x-haskell': 'main = putStrLn "Hello, world!"',
     }, raw=True)
   display_data
-    text/x-haskell
-      main = putStrLn "Hello, world!"
-    text/x-python
-      print("Hello, world!")
-    metadata: {}
+   text/x-haskell
+    main = putStrLn "Hello, world!"
+   text/x-python
+    print("Hello, world!")
+   metadata
+    {
+      "bla": 25
+    }
 code 23
     print('BEWARE: \x1b[1;33;41mugly colors\x1b[m!', file=sys.stderr)
   stream stderr
@@ -44,30 +47,35 @@ code 23
     }
 code 4
     1 / 0
-  error ZeroDivisionError
-    evalue
-      division by zero
-    traceback
-      [0;31m---------------------------------------------------------------------------[0m
-      [0;31mZeroDivisionError[0m                         Traceback (most recent call last)
-      [0;32m<ipython-input-4-bc757c3fda29>[0m in [0;36m<module>[0;34m[0m
-      [0;32m----> 1[0;31m [0;36m1[0m [0;34m/[0m [0;36m0[0m[0;34m[0m[0;34m[0m[0m
-      [0m
-      [0;31mZeroDivisionError[0m: division by zero
+  error
+   ename
+    ZeroDivisionError
+   evalue
+    division by zero
+   traceback
+    [0;31m---------------------------------------------------------------------------[0m
+   -
+    [0;31mZeroDivisionError[0m                         Traceback (most recent call last)
+   -
+    [0;32m<ipython-input-4-bc757c3fda29>[0m in [0;36m<module>[0;34m[0m
+    [0;32m----> 1[0;31m [0;36m1[0m [0;34m/[0m [0;36m0[0m[0;34m[0m[0;34m[0m[0m
+    [0m
+   -
+    [0;31mZeroDivisionError[0m: division by zero
 code 6
     JSON({'one': 1})
   execute_result
-    text/plain
-      <IPython.core.display.JSON object>
-    application/json json
-      {
-       "one": 1
-      }
+   text/plain
+    <IPython.core.display.JSON object>
+   application/json json
+    {
+     "one": 1
+    }
 code 9
     # Empty output!
     display({'text/plain': ''}, raw=True)
   display_data
-    text/plain
+   text/plain
 metadata
   {
    "kernelspec": {
