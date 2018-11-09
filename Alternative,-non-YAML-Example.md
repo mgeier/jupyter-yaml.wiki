@@ -63,6 +63,11 @@ code 6
       {
        "one": 1
       }
+code 9
+    # Empty output!
+    display({'text/plain': ''}, raw=True)
+  display_data
+    text/plain
 metadata
   {
    "kernelspec": {
