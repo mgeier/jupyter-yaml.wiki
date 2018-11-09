@@ -1,8 +1,8 @@
 When YAML compatibility is not necessary, the format can be even more simplified:
 
 ```
-nbformat: 4
-nbformat_minor: 2
+nbformat 4
+nbformat_minor 2
 markdown
     This notebook is part of the `nbsphinx` documentation:
     http://nbsphinx.readthedocs.io/.
@@ -54,6 +54,15 @@ code 4
       [0;32m----> 1[0;31m [0;36m1[0m [0;34m/[0m [0;36m0[0m[0;34m[0m[0;34m[0m[0m
       [0m
       [0;31mZeroDivisionError[0m: division by zero
+code 6
+    JSON({'one': 1})
+  execute_result
+    text/plain
+      <IPython.core.display.JSON object>
+    application/json json
+      {
+       "one": 1
+      }
 metadata
   {
    "kernelspec": {
